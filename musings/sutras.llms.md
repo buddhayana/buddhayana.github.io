@@ -9,7 +9,7 @@ There are thousands of Buddhist texts, spanning many vehicles, disciplines and t
 > - [Mindfulness Meditation. *Satipaṭṭhānasutta (MN 10)*](https://suttacentral.net/mn10/en/sujato?lang=en&layout=plain&reference=none&notes=asterisk&highlight=false&script=latin) contains the longest treatment of satipaṭṭhāna found in the canon, used in almost all traditions.
 > - [The Characteristic of Nonself. *Anatta-lakkhaṇa Sutta (SN 22:59)*](https://suttacentral.net/sn22.59/en/sujato?lang=en&layout=plain&notes=asterisk&highlight=false&script=latin), where the Buddha explains the slogan *This is not mine, I am not this, this is not my self*.
 > - [The Shorter Discourse on Emptiness. *Cūḷa Suññata Sutta (MN 121)*](https://suttacentral.net/mn121/en/sujato?lang=en&layout=plain&notes=asterisk&highlight=false&script=latin), where the Buddha explains how to perceive emptiness step by step.
-> - [With the Kālāmas of Kesamutta. *(AN 3.65)*](https://suttacentral.net/an3.65/en/sujato?lang=en&layout=plain&reference=none&notes=asterisk&highlight=false&script=latin), where the Buddha stresses to don’t take anything by authority, but trust in yourself and walk your own path.
+> - [With the Kālāmas of Kesamutta. *(AN 3.65)*](https://suttacentral.net/an3.65/en/sujato?lang=en&layout=plain&reference=none&notes=asterisk&highlight=false&script=latin), where the Buddha stresses not to take anything by authority, but trust in yourself and walk your own path.
 
 > **NOTE:**
 >
