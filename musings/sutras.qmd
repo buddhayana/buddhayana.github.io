@@ -10,9 +10,21 @@ callout-icon: false
 
 [SuttaCentral](https://suttacentral.net) contains early Buddhist texts, known as the Tipiṭaka or “Three Baskets”. This is a large collection of teachings attributed to the Buddha or his earliest disciples, who were teaching in India around 2500 years ago. They are regarded as sacred canon in all schools of Buddhism.
 
-- [Mindfulness Meditation. _Satipaṭṭhānasutta.](https://suttacentral.net/mn10/en/sujato?lang=en&layout=plain&reference=none&notes=asterisk&highlight=false&script=latin)
-- [The Characteristic of Nonself. _Anattalakkhaṇasutta._](https://suttacentral.net/sn22.59/en/sujato?lang=en&layout=plain&notes=asterisk&highlight=false&script=latin)
-- [The Shorter Discourse on Emptiness. _Cūḷasuññatasutta._](https://suttacentral.net/mn121/en/sujato?lang=en&layout=plain&notes=asterisk&highlight=false&script=latin)
+- [Mindfulness Meditation. _Satipaṭṭhānasutta (MN 10)_](https://suttacentral.net/mn10/en/sujato?lang=en&layout=plain&reference=none&notes=asterisk&highlight=false&script=latin) contains the longest treatment of satipaṭṭhāna found in the canon, used in almost all traditions.
+- [The Characteristic of Nonself. _Anatta-lakkhaṇa Sutta (SN 22:59)_](https://suttacentral.net/sn22.59/en/sujato?lang=en&layout=plain&notes=asterisk&highlight=false&script=latin), where the Buddha explains the slogan _This is not mine, I am not this, this is not my self_.
+- [The Shorter Discourse on Emptiness. _Cūḷa Suññata Sutta (MN 121)_](https://suttacentral.net/mn121/en/sujato?lang=en&layout=plain&notes=asterisk&highlight=false&script=latin), where the Buddha explains how to perceive emptiness step by step.
+- [With the Kālāmas of Kesamutta. _(AN 3.65)_](https://suttacentral.net/an3.65/en/sujato?lang=en&layout=plain&reference=none&notes=asterisk&highlight=false&script=latin), where the Buddha stresses to don't take anything by authority, but trust in yourself and walk your own path.
+
+:::
+
+::: {.callout-note title="Dhamma Talks"}
+
+[dhammatalks.org](https://www.dhammatalks.org/) offers an extensive collection of English translations of suttas from the Pāli Canon as well as a multitude of free downloads of Dhamma from the Kammaṭṭhāna (or Thai Forest) Tradition of Buddhism. The texts are created by Ṭhānissaro Bhikkhu of Metta Forest Monastery. It is interesting to compare the different translations of the same suttas Sutta Central.
+
+- [The Establishing of Mindfulness Discourse. _Satipaṭṭhāna Sutta (MN 10)_](https://www.dhammatalks.org/suttas/MN/MN10.html)
+- [The Shorter Discourse on Emptiness. _Cūḷa Suññata Sutta (MN 121)_](https://www.dhammatalks.org/suttas/MN/MN121.html)
+- [The Five (Brethren). _Pañca Sutta (SN 22:59)_](https://www.dhammatalks.org/suttas/SN/SN22_59.html)
+- [To the Kālāmas. _Kālāma Sutta (AN 3.65)_](https://www.dhammatalks.org/suttas/AN/AN3_66.html)
 
 :::
 
