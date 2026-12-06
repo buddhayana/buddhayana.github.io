@@ -13,7 +13,7 @@ callout-icon: false
 - [Mindfulness Meditation. _Satipaṭṭhānasutta (MN 10)_](https://suttacentral.net/mn10/en/sujato?lang=en&layout=plain&reference=none&notes=asterisk&highlight=false&script=latin) contains the longest treatment of satipaṭṭhāna found in the canon, used in almost all traditions.
 - [The Characteristic of Nonself. _Anatta-lakkhaṇa Sutta (SN 22:59)_](https://suttacentral.net/sn22.59/en/sujato?lang=en&layout=plain&notes=asterisk&highlight=false&script=latin), where the Buddha explains the slogan _This is not mine, I am not this, this is not my self_.
 - [The Shorter Discourse on Emptiness. _Cūḷa Suññata Sutta (MN 121)_](https://suttacentral.net/mn121/en/sujato?lang=en&layout=plain&notes=asterisk&highlight=false&script=latin), where the Buddha explains how to perceive emptiness step by step.
-- [With the Kālāmas of Kesamutta. _(AN 3.65)_](https://suttacentral.net/an3.65/en/sujato?lang=en&layout=plain&reference=none&notes=asterisk&highlight=false&script=latin), where the Buddha stresses to don't take anything by authority, but trust in yourself and walk your own path.
+- [With the Kālāmas of Kesamutta. _(AN 3.65)_](https://suttacentral.net/an3.65/en/sujato?lang=en&layout=plain&reference=none&notes=asterisk&highlight=false&script=latin), where the Buddha stresses not to take anything by authority, but trust in yourself and walk your own path.
 
 :::
 
